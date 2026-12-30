@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Zohaib Haider
 
-<!--
-**zhbhaider-coder/zhbhaider-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small tools in public and share honest status — early access, no inflated claims.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Books in 60 Seconds](https://books60seconds.com) — books60seconds
+- [LinkBhej](https://linkbhej.pages.dev) — Instagram comment-to-DM tool in early access; Meta approval pending, $0 revenue, no customers yet. Also on [Indie Hackers](https://www.indiehackers.com/product/linkbhej).
+- [LeadBhej](https://leadbhej.pages.dev)
+- [VideoBhej](https://videobhej.pages.dev/demo) — daily Shorts pack demo; template backend live, early access, no customers yet. Build notes on [DEV](https://dev.to/zhbhaider/building-videobhej-a-daily-shorts-pack-demo-early-access-no-customers-yet-jmo) and [Hashnode](https://zhbhaider.hashnode.dev/building-videobhej-a-daily-shorts-pack-demo-early-access-no-customers-yet).
+- [Gumroad](https://haiderz03.gumroad.com)
+
+## Writing
+
+- DEV: [@zhbhaider](https://dev.to/zhbhaider)
+- Hashnode: [zhbhaider.hashnode.dev](https://zhbhaider.hashnode.dev)
+- Indie Hackers: [@zhbhaider](https://www.indiehackers.com/zhbhaider)
